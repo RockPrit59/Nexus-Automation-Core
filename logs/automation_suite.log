@@ -1,0 +1,116 @@
+2026-03-04 09:30:44,505 - INFO - Initializing system configurations...
+2026-03-04 09:30:44,507 - INFO - System ready. Monitoring directory: P:\TDA Internship\automation_suite\test_downloads
+2026-03-04 09:48:56,689 - INFO - Initializing system configurations...
+2026-03-04 09:48:56,692 - INFO - FileOrganizer: Started continuous monitoring on P:\TDA Internship\automation_suite\test_downloads
+2026-03-04 10:22:39,078 - INFO - FileOrganizer: Moved 'Screenshot (680).png' to Images
+2026-03-04 10:22:50,854 - INFO - FileOrganizer: Moved 'Screenshot (680).png' to Images
+2026-03-04 10:24:21,850 - INFO - Application terminated gracefully.
+2026-03-07 00:23:37,664 - INFO - Initializing system configurations...
+2026-03-07 00:23:37,670 - INFO - FileOrganizer: Started continuous monitoring on P:\TDA Internship\automation_suite\test_downloads
+2026-03-07 00:23:37,817 - INFO - WebScraper: Initiating connection to https://news.ycombinator.com
+2026-03-07 00:23:40,324 - INFO - WebScraper: Successfully extracted data from 'Hacker News'
+2026-03-07 00:33:35,065 - INFO - FileOrganizer: Started continuous monitoring on P:\TDA Internship\automation_suite\test_downloads
+2026-03-07 00:33:35,124 - INFO - WebScraper: Initiating connection to https://news.ycombinator.com
+2026-03-07 00:33:39,188 - INFO - WebScraper: Successfully extracted data from 'Hacker News'
+2026-03-07 00:33:39,193 - ERROR - Email Sender Error: module 'config' has no attribute 'SENDER_EMAIL'
+2026-03-07 00:34:16,748 - INFO - Application terminated gracefully.
+2026-03-07 00:36:11,077 - INFO - FileOrganizer: Started continuous monitoring on P:\TDA Internship\automation_suite\test_downloads
+2026-03-07 00:36:11,137 - INFO - WebScraper: Initiating connection to https://news.ycombinator.com
+2026-03-07 00:36:13,004 - INFO - WebScraper: Successfully extracted data from 'Hacker News'
+2026-03-07 00:36:13,007 - WARNING - Email Sender: Real credentials not found. Running in simulation mode.
+2026-03-07 00:37:57,500 - INFO - Application terminated gracefully.
+2026-03-07 00:40:03,096 - INFO - FileOrganizer: Started continuous monitoring on P:\TDA Internship\automation_suite\test_downloads
+2026-03-07 00:40:03,600 - INFO - System Monitor: CPU 15.2% | RAM 87.4% | Disk 76.4%
+2026-03-07 00:40:51,371 - INFO - Application terminated gracefully.
+2026-03-07 00:46:03,965 - INFO - Starting Automation Suite GUI...
+2026-03-07 00:46:06,082 - INFO - System Monitor: CPU 14.2% | RAM 86.2% | Disk 76.4%
+2026-03-07 00:46:11,821 - INFO - System Monitor: CPU 5.2% | RAM 86.3% | Disk 76.4%
+2026-03-07 00:46:13,767 - INFO - System Monitor: CPU 7.1% | RAM 86.4% | Disk 76.4%
+2026-03-07 00:46:20,504 - INFO - FileOrganizer: Started continuous monitoring on P:\TDA Internship\automation_suite\test_downloads
+2026-03-07 00:46:32,234 - INFO - WebScraper: Initiating connection to https://news.ycombinator.com
+2026-03-07 00:46:34,470 - INFO - WebScraper: Successfully extracted data from 'Hacker News'
+2026-03-07 00:46:42,552 - WARNING - Email Sender: Real credentials not found. Running in simulation mode.
+2026-03-07 00:47:15,423 - INFO - FileOrganizer: Started continuous monitoring on P:\TDA Internship\automation_suite\test_downloads
+2026-03-07 00:51:34,434 - INFO - Starting Automation Suite GUI...
+2026-03-07 00:51:34,574 - INFO - Task Scheduler: Background thread started.
+2026-03-07 00:51:35,614 - INFO - System Monitor: CPU 16.3% | RAM 86.6% | Disk 76.4%
+2026-03-07 00:51:42,037 - INFO - System Monitor: CPU 3.4% | RAM 86.6% | Disk 76.4%
+2026-03-07 00:51:43,698 - INFO - System Monitor: CPU 12.3% | RAM 86.7% | Disk 76.4%
+2026-03-07 00:51:46,351 - INFO - FileOrganizer: Started continuous monitoring on P:\TDA Internship\automation_suite\test_downloads
+2026-03-07 00:51:54,348 - INFO - WebScraper: Initiating connection to https://news.ycombinator.com
+2026-03-07 00:51:56,629 - INFO - WebScraper: Successfully extracted data from 'Hacker News'
+2026-03-07 00:52:00,501 - INFO - Task Scheduler: Scheduled interval job every 1 minutes
+2026-03-07 00:52:37,327 - INFO - Data successfully exported to P:\TDA Internship\automation_suite\system_report.json
+2026-03-07 00:52:42,891 - INFO - Data successfully exported to P:\TDA Internship\automation_suite\system_report.csv
+2026-03-07 00:53:01,136 - INFO - System Monitor: CPU 18.7% | RAM 84.0% | Disk 76.4%
+2026-03-07 00:54:01,675 - INFO - System Monitor: CPU 42.2% | RAM 85.1% | Disk 76.4%
+2026-03-07 00:56:26,692 - INFO - Starting Automation Suite in CLI Mode...
+2026-03-07 00:56:27,196 - INFO - System Monitor: CPU 18.0% | RAM 86.4% | Disk 76.4%
+2026-03-07 01:03:29,308 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:03:29,446 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:03:30,533 - INFO - System Monitor: CPU 6.7% | RAM 84.1% | Disk 76.4%
+2026-03-07 01:03:41,668 - INFO - System Monitor: CPU 1.6% | RAM 84.1% | Disk 76.4%
+2026-03-07 01:03:46,741 - INFO - FileOrganizer: Started continuous monitoring on P:\TDA Internship\automation_suite\test_downloads
+2026-03-07 01:03:54,111 - INFO - Task Scheduler: Scheduled interval job every 1 minutes
+2026-03-07 01:03:57,597 - INFO - WebScraper: Initiating connection to https://news.ycombinator.com
+2026-03-07 01:03:57,601 - INFO - WebScraper: Using rotating proxy - http://8.210.83.33:80
+2026-03-07 01:04:02,617 - WARNING - Proxy http://8.210.83.33:80 failed. Falling back to direct connection...
+2026-03-07 01:04:04,748 - INFO - WebScraper: Successfully extracted data from 'Hacker News'
+2026-03-07 01:04:39,307 - INFO - System Monitor: CPU 10.3% | RAM 82.9% | Disk 76.4%
+2026-03-07 01:04:40,308 - INFO - WebScraper: Initiating connection to https://news.ycombinator.com
+2026-03-07 01:04:40,309 - INFO - WebScraper: Using rotating proxy - http://8.210.83.33:80
+2026-03-07 01:04:45,322 - WARNING - Proxy http://8.210.83.33:80 failed. Falling back to direct connection...
+2026-03-07 01:04:47,280 - INFO - WebScraper: Successfully extracted data from 'Hacker News'
+2026-03-07 01:04:48,288 - WARNING - Email Sender: Real credentials not found. Running in simulation mode.
+2026-03-07 01:04:49,292 - INFO - Data successfully exported to P:\TDA Internship\automation_suite\workflow_report.json
+2026-03-07 01:04:55,006 - INFO - System Monitor: CPU 4.7% | RAM 83.0% | Disk 76.4%
+2026-03-07 01:05:55,573 - INFO - System Monitor: CPU 9.4% | RAM 82.1% | Disk 76.4%
+2026-03-07 01:06:56,124 - INFO - System Monitor: CPU 7.3% | RAM 83.4% | Disk 76.4%
+2026-03-07 01:07:56,679 - INFO - System Monitor: CPU 1.0% | RAM 82.8% | Disk 76.4%
+2026-03-07 01:08:57,231 - INFO - System Monitor: CPU 1.8% | RAM 82.9% | Disk 76.4%
+2026-03-07 01:09:57,770 - INFO - System Monitor: CPU 5.8% | RAM 82.2% | Disk 76.4%
+2026-03-07 01:10:58,306 - INFO - System Monitor: CPU 19.1% | RAM 83.5% | Disk 76.4%
+2026-03-07 01:14:39,555 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:14:39,960 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:14:41,248 - INFO - System Monitor: CPU 12.9% | RAM 85.9% | Disk 76.7%
+2026-03-07 01:14:54,567 - INFO - FileOrganizer: Started continuous monitoring on P:\TDA Internship\automation_suite\test_downloads
+2026-03-07 01:15:03,266 - INFO - WebScraper: Initiating connection to https://news.ycombinator.com
+2026-03-07 01:15:03,273 - INFO - WebScraper: Using rotating proxy - http://8.210.83.33:80
+2026-03-07 01:15:08,288 - WARNING - Proxy http://8.210.83.33:80 failed. Falling back to direct connection...
+2026-03-07 01:15:10,324 - INFO - WebScraper: Successfully extracted data from 'Hacker News'
+2026-03-07 01:15:19,125 - INFO - Task Scheduler: Scheduled interval job every 1 minutes
+2026-03-07 01:15:24,155 - INFO - System Monitor: CPU 4.7% | RAM 86.5% | Disk 76.7%
+2026-03-07 01:15:47,808 - WARNING - Email Sender: Real credentials not found. Running in simulation mode.
+2026-03-07 01:15:48,810 - INFO - WebScraper: Initiating connection to https://news.ycombinator.com
+2026-03-07 01:15:48,811 - INFO - WebScraper: Using rotating proxy - http://103.155.217.225:8080
+2026-03-07 01:15:52,069 - WARNING - Proxy http://103.155.217.225:8080 failed. Falling back to direct connection...
+2026-03-07 01:15:54,032 - INFO - WebScraper: Successfully extracted data from 'Hacker News'
+2026-03-07 01:15:55,534 - INFO - System Monitor: CPU 22.0% | RAM 86.0% | Disk 76.7%
+2026-03-07 01:15:56,536 - INFO - Data successfully exported to P:\TDA Internship\automation_suite\workflow_report.json
+2026-03-07 01:20:45,695 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:20:45,931 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:20:47,022 - INFO - System Monitor: CPU 9.4% | RAM 89.2% | Disk 76.8%
+2026-03-07 01:26:56,493 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:26:56,696 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:26:57,833 - INFO - System Monitor: CPU 13.1% | RAM 85.5% | Disk 76.8%
+2026-03-07 01:33:51,274 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:33:51,506 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:33:52,574 - INFO - System Monitor: CPU 6.1% | RAM 85.4% | Disk 76.8%
+2026-03-07 01:36:31,581 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:36:31,829 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:36:32,904 - INFO - System Monitor: CPU 9.4% | RAM 85.7% | Disk 76.8%
+2026-03-07 01:40:04,960 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:40:05,148 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:40:06,314 - INFO - System Monitor: CPU 11.7% | RAM 86.3% | Disk 76.8%
+2026-03-07 01:43:35,510 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:43:35,728 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:46:29,203 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:46:29,567 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:46:30,653 - INFO - System Monitor: CPU 6.0% | RAM 86.8% | Disk 76.8%
+2026-03-07 01:47:23,916 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:47:24,113 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:47:25,216 - INFO - System Monitor: CPU 4.9% | RAM 84.5% | Disk 76.8%
+2026-03-07 01:49:27,533 - INFO - Starting Automation Suite in GUI Mode...
+2026-03-07 01:49:27,729 - INFO - Task Scheduler: Background thread started.
+2026-03-07 01:49:28,914 - INFO - System Monitor: CPU 4.9% | RAM 77.3% | Disk 76.8%
+2026-03-07 01:50:16,157 - INFO - System Monitor: CPU 11.1% | RAM 81.6% | Disk 76.8%

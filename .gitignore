@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+test_downloads/
+test_organized/
+*.csv
+*.json
